@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selamanya Kita</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="siteHeader">
+  <a class="brand" href="#home"><span>♥</span> Selamanya Kita</a>
+  <nav aria-label="Navigasi utama"><a href="#home">Beranda</a><a href="#letter">Surat</a><a href="#memories">Kenangan</a></nav>
+</header>
+<main>
+  <section class="hero" id="home">
+    <video class="heroVideo" autoplay muted loop playsinline controls preload="metadata" poster="couple.png" aria-label="Video latar beranda"><source src="beranda.mp4" type="video/mp4"></video>
+    <div class="heroShade" aria-hidden="true"></div>
+    <div class="intro">
+      <p class="eyebrow">✦ &nbsp; UNTUK SATU HATI</p>
+      <h1><span>Untuk</span> <span>kamu,</span><br><em><span>selamanya.</span></em></h1>
+      <p>Di antara jutaan cerita, kisah kita adalah yang paling indah. Sebuah ruang kecil untuk semua rasa dan kenangan kita.</p>
+      <a class="button" href="#letter">Baca surat cinta ↗</a>
+    </div>
+  </section>
+  <section class="cards" id="letter">
+    <article class="panel">
+      <p class="eyebrow">01 &nbsp; / &nbsp; SURAT CINTA</p>
+      <h2>Sepucuk rasa</h2>
+      <details><summary>Buka surat ♥</summary><p>Sayang, terima kasih sudah hadir dan membuat hari-hariku lebih hangat. Aku ingin terus berjalan bersamamu, melewati hari biasa maupun hari istimewa. Aku sayang kamu, hari ini dan seterusnya.</p></details>
+    </article>
+    <article class="panel photoPanel"><video class="memoryVideo" controls playsinline preload="metadata" aria-label="Video kenangan"><source src="kenangan.mp4" type="video/mp4">Browser kamu tidak mendukung video ini.</video></article>
+  </section>
+  <section class="panel album" id="memories">
+    <p class="eyebrow">03 &nbsp; / &nbsp; KENANGAN</p>
+    <h2>Album cerita kita</h2>
+    <p>Geser foto atau pilih foto untuk melihatnya lebih besar.</p>
+    <div class="gallery" aria-label="Album foto">
+      <a class="galleryPhoto" href="#foto1" aria-label="Buka foto 1"><img src="album/foto-1.png" alt="Kenangan kita 1" loading="lazy"><span>Foto 1 ↗</span></a>
+      <a class="galleryPhoto" href="#foto2" aria-label="Buka foto 2"><img src="album/foto-2.png" alt="Kenangan kita 2" loading="lazy"><span>Foto 2 ↗</span></a>
+      <a class="galleryPhoto" href="#foto3" aria-label="Buka foto 3"><img src="album/foto-3.png" alt="Kenangan kita 3" loading="lazy"><span>Foto 3 ↗</span></a>
+      <a class="galleryPhoto" href="#foto4" aria-label="Buka foto 4"><img src="album/foto-4.png" alt="Kenangan kita 4" loading="lazy"><span>Foto 4 ↗</span></a>
+      <a class="galleryPhoto" href="#foto5" aria-label="Buka foto 5"><img src="album/foto-5.png" alt="Kenangan kita 5" loading="lazy"><span>Foto 5 ↗</span></a>
+      <a class="galleryPhoto" href="#foto6" aria-label="Buka foto 6"><img src="album/foto-6.png" alt="Kenangan kita 6" loading="lazy"><span>Foto 6 ↗</span></a>
+      <a class="galleryPhoto" href="#foto7" aria-label="Buka foto 7"><img src="album/foto-7.png" alt="Kenangan kita 7" loading="lazy"><span>Foto 7 ↗</span></a>
+    </div>
+  </section>
+</main>
+<section class="viewer" id="foto1" aria-label="Foto 1"><a class="viewerBackdrop" href="#memories" aria-label="Tutup foto"></a><div class="viewerContent"><a class="close" href="#memories" aria-label="Tutup foto">✕</a><img src="album/foto-1.png" alt="Kenangan kita 1"><div class="viewerNav"><a href="#foto7" aria-label="Foto sebelumnya">←</a><span>1 / 7</span><a href="#foto2" aria-label="Foto berikutnya">→</a></div></div></section>
+<section class="viewer" id="foto2" aria-label="Foto 2"><a class="viewerBackdrop" href="#memories" aria-label="Tutup foto"></a><div class="viewerContent"><a class="close" href="#memories" aria-label="Tutup foto">✕</a><img src="album/foto-2.png" alt="Kenangan kita 2"><div class="viewerNav"><a href="#foto1" aria-label="Foto sebelumnya">←</a><span>2 / 7</span><a href="#foto3" aria-label="Foto berikutnya">→</a></div></div></section>
+<section class="viewer" id="foto3" aria-label="Foto 3"><a class="viewerBackdrop" href="#memories" aria-label="Tutup foto"></a><div class="viewerContent"><a class="close" href="#memories" aria-label="Tutup foto">✕</a><img src="album/foto-3.png" alt="Kenangan kita 3"><div class="viewerNav"><a href="#foto2" aria-label="Foto sebelumnya">←</a><span>3 / 7</span><a href="#foto4" aria-label="Foto berikutnya">→</a></div></div></section>
+<section class="viewer" id="foto4" aria-label="Foto 4"><a class="viewerBackdrop" href="#memories" aria-label="Tutup foto"></a><div class="viewerContent"><a class="close" href="#memories" aria-label="Tutup foto">✕</a><img src="album/foto-4.png" alt="Kenangan kita 4"><div class="viewerNav"><a href="#foto3" aria-label="Foto sebelumnya">←</a><span>4 / 7</span><a href="#foto5" aria-label="Foto berikutnya">→</a></div></div></section>
+<section class="viewer" id="foto5" aria-label="Foto 5"><a class="viewerBackdrop" href="#memories" aria-label="Tutup foto"></a><div class="viewerContent"><a class="close" href="#memories" aria-label="Tutup foto">✕</a><img src="album/foto-5.png" alt="Kenangan kita 5"><div class="viewerNav"><a href="#foto4" aria-label="Foto sebelumnya">←</a><span>5 / 7</span><a href="#foto6" aria-label="Foto berikutnya">→</a></div></div></section>
+<section class="viewer" id="foto6" aria-label="Foto 6"><a class="viewerBackdrop" href="#memories" aria-label="Tutup foto"></a><div class="viewerContent"><a class="close" href="#memories" aria-label="Tutup foto">✕</a><img src="album/foto-6.png" alt="Kenangan kita 6"><div class="viewerNav"><a href="#foto5" aria-label="Foto sebelumnya">←</a><span>6 / 7</span><a href="#foto7" aria-label="Foto berikutnya">→</a></div></div></section>
+<section class="viewer" id="foto7" aria-label="Foto 7"><a class="viewerBackdrop" href="#memories" aria-label="Tutup foto"></a><div class="viewerContent"><a class="close" href="#memories" aria-label="Tutup foto">✕</a><img src="album/foto-7.png" alt="Kenangan kita 7"><div class="viewerNav"><a href="#foto6" aria-label="Foto sebelumnya">←</a><span>7 / 7</span><a href="#foto1" aria-label="Foto berikutnya">→</a></div></div></section>
+<footer>♥ &nbsp; Dibuat untuk cerita kita</footer>
+</body>
+</html>
+
+
+
+
+
